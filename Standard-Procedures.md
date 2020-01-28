@@ -1,4 +1,4 @@
-**-- TO DO: THIS WHOLE PAGE NEEDS TO BE REWRITTEN**
+_**--- TO DO: THIS WHOLE PAGE NEEDS TO BE REWRITTEN!!! ---**_
 
 Standard procedures give a quick overview of common and repetitive tasks.
 
@@ -157,8 +157,8 @@ And here are the steps in more detail...
 8)  Create file `TableNameController.js` for your new table in directory `server/src/controllers`,
     and implement the controller methods called by the router. Here's a sample to handle http
     request `GET /:id` for table `roles`:
-      
-     `async get (req, res) { debugGet('INPUT: req.params=%o, req.body=%o, req.query=%o', req.params, req.body, req.query) var retObj = {} const result = await RolesHelpers.get(req.params.id) if (result.status==='error') { res.status(404).send(result) debugGet('RETURNS: error=%o', result) } else { res.status(200).send(result) debugGet('RETURNS: %o', result) } },`
+
+    `async get (req, res) { debugGet('INPUT: req.params=%o, req.body=%o, req.query=%o', req.params, req.body, req.query) var retObj = {} const result = await RolesHelpers.get(req.params.id) if (result.status==='error') { res.status(404).send(result) debugGet('RETURNS: error=%o', result) } else { res.status(200).send(result) debugGet('RETURNS: %o', result) } },`
 
         _**Note**: Also, check out the standard procedure for debug statements on this page._
 

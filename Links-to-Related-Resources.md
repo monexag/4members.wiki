@@ -1,9 +1,11 @@
+_**--- TO DO: THIS WHOLE PAGE NEEDS TO BE REWRITTEN!!! ---**_
+
 For the sake of easy access, this directory of links to resources is grouped
 according to the structure of the project. At the end there are links to further
 resources like web tutorials, blogs and so on.
 
-
 ## Client
+
 - [Vue.js](https://vuejs.org/)
 - [Vuex](https://github.com/vuejs/vuex): Centralized State Management for Vue.js
 - [Vuetify](https://vuetifyjs.com/en/): Material Design Component Framework
@@ -19,14 +21,14 @@ resources like web tutorials, blogs and so on.
 - [vue-material-design-icons](https://www.npmjs.com/package/vue-material-design-icons)
 - [Material Design Icons - Baseline](https://material.io/tools/icons/?style=baseline)
 
-
 ## Database - PostgreSQL
+
 - [EnterpriseDB Download Site for PostgreSQL](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 - [PostgreSQL](https://www.postgresql.org/)
 - [pg-error-constants](https://www.npmjs.com/package/pg-error-constants)
 
-
 ## Server
+
 - [Node](https://nodejs.org/)
 - [nvm](https://github.com/creationix/nvm): Node Version Manager - Simple bash script to manage multiple active node.js versions
 - [npm](https://www.npmjs.com/): Node Package Manager
@@ -45,8 +47,8 @@ resources like web tutorials, blogs and so on.
 - [node-jsonwebtoken](https://github.com/auth0/node-jsonwebtoken)
 - [Sentry](https://sentry.io/welcome/): Open-source error tracking that helps developers monitor and fix crashes in real time
 
-
 ## Online Courses, Tutorials, Blogs & More
+
 - [Vue Mastery](https://www.vuemastery.com/courses)
 - [Node.js API Authentication With JWT](https://www.youtube.com/watch?v=7nafaH9SddU)
 - [HTTP Status Codes](http://www.restapitutorial.com/httpstatuscodes.html)

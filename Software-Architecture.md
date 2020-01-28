@@ -69,7 +69,7 @@ possible should outweigh this handicap.
 
 ### Persistence
 
-**--- TO DO: ADJUST FOLLOWING SECTION DEPENDING ON WETHER MYSQL OR POSTGRESQL IS USED\***
+_**--- TO DO: ADJUST FOLLOWING SECTION DEPENDING ON WETHER MYSQL OR POSTGRESQL IS USED!!! ---**_
 This said, we decided to use ProgreSQL DDL and `.sql` scripts to define
 database objects over the use of respective Javascript libraries like Knex.js.
 This of course contradicts the above mentioned statement of
@@ -91,7 +91,7 @@ support by according well established open-source libraries (i10n).
 
 ### Database Server
 
-**--- TO DO: ADJUST FOLLOWING SECTION DEPENDING ON WETHER MYSQL OR POSTGRESQL IS USED**
+_**--- TO DO: ADJUST FOLLOWING SECTION DEPENDING ON WETHER MYSQL OR POSTGRESQL IS USED!!! ---**_
 We decided on using a relational database in the back since a membership
 management solution like 4members is a data-centric application. PostgreSQL
 is used as persistent storage in the back. It is a widely used and accepted
@@ -103,7 +103,7 @@ Zeit's Now, Surge.sh or Netlify.
 
 ### Web Server
 
-**--- TO DO: ADJUST DEPENDING ON FRAMEWORK USED**
+_**--- TO DO: ADJUST DEPENDING ON FRAMEWORK USED!!! ---**_
 Express on top of Node is used to serve HTTP-Requests coming over the network
 (Internet). Nodemon is installed and used to restart
 the server automatically whenever file changes are saved. Nodemon is used to
@@ -223,20 +223,20 @@ GitHub, Facebook, Twitter, LinkedIn & Co has yet to be taken.
 
 ### Debuging
 
-**--- TO DO: CHECK IF STILL VALID FOR THIS PROJECT**
+_**--- TO DO: CHECK IF STILL VALID FOR THIS PROJECT!!! ---**_
 Node module `debug` is used to toggle the debug output for different parts of
 the server modules as well as the modules as a whole.
 
 ### Validation
 
-**--- TO DO: CHECK IF STILL VALID FOR THIS PROJECT**
+_**--- TO DO: CHECK IF STILL VALID FOR THIS PROJECT!!! ---**_
 The `express-validator` is used for data input validation. Validation routines
 are put in express' middleware.
 
 ### TDD/BDD Approach and Testing
 
-**--- TO DO: CHECK IF STILL VALID FOR THIS PROJECT**
-**--- IT MIGHT RATHER BE JEST FOR UNIT TESTING AND CYPRESS FOR INTEGRATION TESTING**
+_**--- TO DO: CHECK IF STILL VALID FOR THIS PROJECT!!! ---**_
+_**--- IT MIGHT RATHER BE JEST FOR UNIT TESTING AND CYPRESS FOR INTEGRATION TESTING!!! ---**_
 [Mocha](https://mochajs.org/) and [Chai](http://www.chaijs.com/) are used for unit and integration testing. We decided to use Chai's assertion style `should`. The chain-capable BDD style provides an expressive language & readable format. Faker is used to produce seed data.
 We heavily believe in unit and integration testing to produce reliable code. Mocha and Chai idealy support our BDD
 approach of:
@@ -257,8 +257,8 @@ enabled through the environment variable `NODE_ENV`.
 
 ### Frontend Development Framework
 
-**--- TO DO: CHECK IF STILL VALID FOR THIS PROJECT**
-**--- FOR INSTANCE IF QUASAR IS USED ADJUST ACCORDINGLY**
+_**--- TO DO: CHECK IF STILL VALID FOR THIS PROJECT!!! ---**_
+_**--- FOR INSTANCE IF QUASAR IS USED ADJUST ACCORDINGLY!!! ---**_
 Web frontend development is based on the Vue.js framework. Vue.js is one of
 the more modern HTML, CSS and Javascript frameworks. It’s believed to have a
 less steep learning curve and less complexity. Also, it is less restrictive

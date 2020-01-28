@@ -16,5 +16,6 @@ them to do.
 - [[Functionality|Functionality]]
 - [[Standard Procedures|Standard Procedures]]
 - [[The 4members Cook Book|The 4members Cook Book]]
+- [[Check Lists]]
 - [[Links to Related Resources]]
 - [[Glossary|Glossary]]
