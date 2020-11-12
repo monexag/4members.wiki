@@ -19,3 +19,4 @@ them to do.
 - [[Check Lists]]
 - [[Links to Related Resources]]
 - [[Glossary|Glossary]]
+- [[Ideas Collection|Ideas Collection]]

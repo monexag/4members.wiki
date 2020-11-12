@@ -1,0 +1,34 @@
+The following ist a collection of ideas around 4members that came up during talks, discussions, workshops etc. It's probably mainly about functionality, but it should not be restricted in any kind of way.
+
+- member section, member activities
+- member services
+  - applications & forms
+  - personal results, scores
+- member administration
+  - addresses
+  - fees
+- user roles and access management
+- member roles (roles within the clug, e.g. president, honorary member etc.)
+- member structure, member groups, e.g. seniors, juniors etc.
+- members don't necessarily have to be users and vice versa
+- virtual general assembly (agenda, petitions, polls, elections, chat, video chat)
+- chat, video chat
+- bulletin board
+- club information, news, success stories, reports, press releases, announcements
+- merchandizing (t-shirts, coffee cups etc.), reduced prices for members
+- official history of shows, events, results (searchable by third parties)
+- hierarchical calendar (general calendar made up of youth-up-to-13, youth-14-18, adult and senior calendars for instance)
+- sponsorship management
+- accounting and financial reporting, tax reporting, accounts receivable, accounts payable
+- club website
+- club app
+- interfaces
+  - payment infrastructures
+  - accounting infrastructures
+  - events / results infrastructure
+- event management (shows, tournaments, games, etc.)
+  - invitations
+- CRM
+  - potential new members
+  - club marketing
+-
